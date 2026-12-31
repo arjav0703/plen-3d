@@ -5,14 +5,22 @@ extends CharacterBody3D
 @onready var model: Node3D = $ComPlaneV22
 @export var max_speed := 60.0
 @export var acceleration := 10.0
+@export var drag := 3
 @export var turn_speed := 25.0
 
-var speed := 0.0
+@export var speed := 0.0
+
+var throttle := 0.0
 
 func _physics_process(delta: float) -> void:
-	var throttle := Input.get_axis("S", "W")
-	speed = clamp(speed + throttle * acceleration * delta, 0.0, max_speed)
-
+	throttle = clamp(throttle + Input.get_axis("S", "W") * 0.5 * delta, 0.0, 1.0)
+	var target_speed = throttle * max_speed
+	if target_speed > speed:
+		speed = move_toward(speed, target_speed, acceleration * delta)
+	elif target_speed < speed:
+		speed = move_toward(speed, target_speed, drag * delta)
+		
+	
 	var turn := Input.get_axis("A", "D")
 	rotate_y(deg_to_rad(-turn * turn_speed * delta))
 	
