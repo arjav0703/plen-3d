@@ -78,5 +78,8 @@ func _physics_process(delta: float) -> void:
 		velocity.y = -1.0
 	elif speed < takeoff_speed:
 		velocity.y -= (1.0 - speed / takeoff_speed) * 30.0
+		
+	if self.global_position.y < 0:
+		global_position.y = 0
 
 	move_and_slide()
