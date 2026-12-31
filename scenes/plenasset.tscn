@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cxl4ptnec8qjl" path="res://plane_assetpack/ComPlaneV2.glb" id="1_br2r2"]
 [ext_resource type="Script" uid="uid://ca7mp5hfael4k" path="res://scripts/strobelight.gd" id="2_8payu"]
+[ext_resource type="Script" uid="uid://c8bw225l1b6lp" path="res://scripts/retract_gear.gd" id="2_i4baq"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5r1c7"]
 emission_enabled = true
@@ -16,6 +17,9 @@ height = 0.008
 is_hemisphere = true
 
 [node name="ComPlaneV22" unique_id=779997909 instance=ExtResource("1_br2r2")]
+script = ExtResource("2_i4baq")
+
+[node name="Node3D" type="Node3D" parent="ComPlaneV2" parent_id_path=PackedInt32Array(1700322793) index="6" unique_id=957688399]
 
 [node name="Greenlight" type="OmniLight3D" parent="." index="1" unique_id=1836392914]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0773029, 0.25111884, -0.40612286)

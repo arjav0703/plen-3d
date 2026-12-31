@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cmf6vm3hf1j8t"]
 
-[ext_resource type="Script" uid="uid://c3ab0pppt2qia" path="res://scenes/character_body_3d.gd" id="1_5dr6n"]
+[ext_resource type="Script" uid="uid://c3ab0pppt2qia" path="res://scripts/plen_movement.gd" id="1_5dr6n"]
 [ext_resource type="PackedScene" uid="uid://vij0heghlp7o" path="res://scenes/plenasset.tscn" id="2_5dr6n"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_pq04u"]
@@ -10,7 +10,7 @@ size = Vector3(2.61615, 0.76171875, 3.3625488)
 script = ExtResource("1_5dr6n")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1816102245]
-transform = Transform3D(-0.99938536, 0, -0.035055693, 0, 1, 0, 0.035055693, 0, -0.99938536, 0, 0.7931155, -2.3843274)
+transform = Transform3D(-0.99938536, 0, -0.035055693, 0, 1, 0, 0.035055693, 0, -0.99938536, 0, 0.5527322, -2.8295317)
 fov = 76.46346
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=611269654]
