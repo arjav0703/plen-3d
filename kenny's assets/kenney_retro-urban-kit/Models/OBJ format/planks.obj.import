@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cl1fm0kmogx6s"
+path="res://.godot/imported/planks.obj-7509e7121d4256817d438b15717f11ab.mesh"
+
+[deps]
+
+files=["res://.godot/imported/planks.obj-7509e7121d4256817d438b15717f11ab.mesh"]
+
+source_file="res://kenny's assets/kenney_retro-urban-kit/Models/OBJ format/planks.obj"
+dest_files=["res://.godot/imported/planks.obj-7509e7121d4256817d438b15717f11ab.mesh", "res://.godot/imported/planks.obj-7509e7121d4256817d438b15717f11ab.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
