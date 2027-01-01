@@ -8,7 +8,7 @@ extends CharacterBody3D
 @export var mouse_sensitivity := 0.1
 @export var max_pitch := 30.0
 @export var max_roll := 60.0
-@export var control_smoothing := 2.0
+@export var control_smoothing := 1
 @export var invert_y := false
 
 @onready var model: Node3D = $ComPlaneV22
@@ -40,7 +40,7 @@ func _unhandled_input(event: InputEvent) -> void:
 func _physics_process(delta: float) -> void:
 	var grounded := is_on_floor()
 	var lever := Input.get_axis("S", "W")
-	throttle = clamp(throttle + lever * 0.5 * delta, 0.0, 1.0)
+	throttle = clamp(throttle + lever * 0.3 * delta, 0.0, 1.0)
 
 	var air_drag := acceleration * pow(speed / max_speed, 2)
 	speed += (throttle * acceleration - air_drag - 4.0 * sin(pitch)) * delta
