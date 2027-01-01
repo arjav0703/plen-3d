@@ -69,8 +69,8 @@ shader_parameter/cirrus_texture = ExtResource("4_trceg")
 shader_parameter/cirrus_intensity = 2.25
 shader_parameter/cirrus_absorption = 2.0
 shader_parameter/cirrus_sky_tint_fade = 0.0
-shader_parameter/cirrus_position1 = Vector2(0.12948023, 0.12948023)
-shader_parameter/cirrus_position2 = Vector2(0.12948023, 0.12948023)
+shader_parameter/cirrus_position1 = Vector2(0.15244095, 0.15244095)
+shader_parameter/cirrus_position2 = Vector2(0.15244095, 0.15244095)
 shader_parameter/cumulus_enabled = true
 shader_parameter/cumulus_hq_noise = false
 shader_parameter/cumulus_steps_zenith = 10
@@ -88,7 +88,7 @@ shader_parameter/cumulus_partial_mie_phase = Vector3(0.957564, 1.042436, 0.412)
 shader_parameter/cumulus_sky_tint_fade = 0.0
 shader_parameter/cumulus_quarter_res = true
 shader_parameter/detailed_reflections = true
-shader_parameter/cumulus_position = Vector2(0.64731634, 0.64731634)
+shader_parameter/cumulus_position = Vector2(0.7620909, 0.7620909)
 shader_parameter/show_azimuthal_grid = false
 shader_parameter/azimuthal_grid_color = Color(0.87058824, 0.72156864, 0.5294118, 1)
 shader_parameter/azimuthal_grid_rotation_offset = 0.03
@@ -164,6 +164,3 @@ offset_right = 40.0
 offset_bottom = 23.0
 
 [node name="Airport" parent="." unique_id=925528847 instance=ExtResource("13_trceg")]
-
-[node name="Airport2" parent="." unique_id=1016128630 instance=ExtResource("13_trceg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4574.5693, 0, 222.88632)
