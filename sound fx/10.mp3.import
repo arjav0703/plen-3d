@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b2rjqoe78fjfm"
+path="res://.godot/imported/10.mp3-046354251444d498cb4ce7874726c873.mp3str"
+
+[deps]
+
+source_file="res://sound fx/10.mp3"
+dest_files=["res://.godot/imported/10.mp3-046354251444d498cb4ce7874726c873.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

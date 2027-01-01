@@ -11,7 +11,9 @@ extends CharacterBody3D
 @export var control_smoothing := 1
 @export var invert_y := false
 
+@onready var pull_up_alarm: AudioStreamPlayer = $"Audio Node/Pull Up Alarm"
 @onready var model: Node3D = $ComPlaneV22
+
 
 var speed := 0.0
 var throttle := 0.0

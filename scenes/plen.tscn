@@ -2,12 +2,71 @@
 
 [ext_resource type="Script" uid="uid://c3ab0pppt2qia" path="res://scripts/plen_movement.gd" id="1_5dr6n"]
 [ext_resource type="PackedScene" uid="uid://vij0heghlp7o" path="res://scenes/plenasset.tscn" id="2_5dr6n"]
+[ext_resource type="Script" uid="uid://c6bye4v5pny4m" path="res://scripts/plenaudio.gd" id="2_c430t"]
+[ext_resource type="AudioStream" uid="uid://d0oc357nuiefv" path="res://sound fx/airplane-pull-up-alarm.mp3" id="3_swf74"]
+[ext_resource type="AudioStream" uid="uid://x0la1hootbft" path="res://sound fx/ernyslts-aircraft-cabin-sound-129404.mp3" id="4_3atkj"]
+[ext_resource type="AudioStream" uid="uid://dit242lihb1al" path="res://sound fx/airbus-stall.mp3" id="5_ewjvj"]
+[ext_resource type="AudioStream" uid="uid://bkx4jmfe0ekbb" path="res://sound fx/airplane-ding-dong.mp3" id="6_kolhv"]
+[ext_resource type="AudioStream" uid="uid://c4dufyxjh13hn" path="res://sound fx/Retard.mp3" id="7_0tli2"]
+[ext_resource type="AudioStream" uid="uid://co2omvtsqhyyj" path="res://sound fx/50.mp3" id="8_733p5"]
+[ext_resource type="AudioStream" uid="uid://cn8wp8po38ryc" path="res://sound fx/40.mp3" id="9_kqirq"]
+[ext_resource type="AudioStream" uid="uid://bm0gjc7r8o2q2" path="res://sound fx/30.mp3" id="10_3atkj"]
+[ext_resource type="AudioStream" uid="uid://c7hxtper34arw" path="res://sound fx/20.mp3" id="11_cu1jb"]
+[ext_resource type="AudioStream" uid="uid://b2rjqoe78fjfm" path="res://sound fx/10.mp3" id="12_8yags"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_pq04u"]
 size = Vector3(2.61615, 0.76171875, 3.3625488)
 
 [node name="Plen" type="CharacterBody3D" unique_id=79850679]
 script = ExtResource("1_5dr6n")
+
+[node name="Audio" type="Node3D" parent="." unique_id=1516478288]
+script = ExtResource("2_c430t")
+
+[node name="Pull Up" type="AudioStreamPlayer" parent="Audio" unique_id=1409149784]
+stream = ExtResource("3_swf74")
+
+[node name="Engine" type="AudioStreamPlayer" parent="Audio" unique_id=1269189743]
+stream = ExtResource("4_3atkj")
+
+[node name="Gear" type="AudioStreamPlayer" parent="Audio" unique_id=833284782]
+
+[node name="Stall" type="AudioStreamPlayer" parent="Audio" unique_id=1755562430]
+stream = ExtResource("5_ewjvj")
+volume_db = 4.561
+
+[node name="DingDong" type="AudioStreamPlayer" parent="Audio" unique_id=1184771026]
+stream = ExtResource("6_kolhv")
+
+[node name="Retard" type="AudioStreamPlayer" parent="Audio" unique_id=680730331]
+stream = ExtResource("7_0tli2")
+volume_db = 4.561
+pitch_scale = 0.9
+
+[node name="50" type="AudioStreamPlayer" parent="Audio" unique_id=1388827426]
+stream = ExtResource("8_733p5")
+volume_db = 3.782
+pitch_scale = 0.85
+
+[node name="40" type="AudioStreamPlayer" parent="Audio" unique_id=1750972722]
+stream = ExtResource("9_kqirq")
+volume_db = 3.649
+pitch_scale = 0.85
+
+[node name="30" type="AudioStreamPlayer" parent="Audio" unique_id=2072229515]
+stream = ExtResource("10_3atkj")
+volume_db = 3.65
+pitch_scale = 0.85
+
+[node name="20" type="AudioStreamPlayer" parent="Audio" unique_id=579611580]
+stream = ExtResource("11_cu1jb")
+volume_db = 3.649
+pitch_scale = 0.85
+
+[node name="10" type="AudioStreamPlayer" parent="Audio" unique_id=1762086559]
+stream = ExtResource("12_8yags")
+volume_db = 3.649
+pitch_scale = 0.85
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1816102245]
 transform = Transform3D(-0.99938536, 0, -0.035055693, 0, 1, 0, 0.035055693, 0, -0.99938536, 0, 0.5527322, -2.8295317)

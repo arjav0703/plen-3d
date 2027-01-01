@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://x0la1hootbft"
+path="res://.godot/imported/ernyslts-aircraft-cabin-sound-129404.mp3-c1578d336098c62fb68cfbef165f2446.mp3str"
+
+[deps]
+
+source_file="res://sound fx/ernyslts-aircraft-cabin-sound-129404.mp3"
+dest_files=["res://.godot/imported/ernyslts-aircraft-cabin-sound-129404.mp3-c1578d336098c62fb68cfbef165f2446.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
