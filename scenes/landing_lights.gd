@@ -14,6 +14,8 @@ var tween: Tween
 	$"Landing light3",
 ]
 
+@onready var switch_sound: AudioStreamPlayer = $"Switch"
+
 func _ready() -> void:
 	for light in lights:
 		light.light_energy = max_energy if lightson else 0.0
@@ -22,6 +24,7 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("L"):
 		lightson = !lightson
+		switch_sound.play()
 		onlightchange.emit()
 
 func toggle_lights() -> void:

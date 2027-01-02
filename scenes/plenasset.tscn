@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://ca7mp5hfael4k" path="res://scripts/strobelight.gd" id="2_8payu"]
 [ext_resource type="Script" uid="uid://c8bw225l1b6lp" path="res://scripts/retract_gear.gd" id="2_i4baq"]
 [ext_resource type="Script" uid="uid://mv1x5nwv7vw0" path="res://scenes/landing_lights.gd" id="4_twpax"]
+[ext_resource type="AudioStream" uid="uid://ybi2aephc8ps" path="res://sound fx/soundreality-light-switch-156813.mp3" id="5_0uyxw"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5r1c7"]
 emission_enabled = true
@@ -98,3 +99,6 @@ light_size = 1.0
 distance_fade_enabled = true
 spot_range = 2389.359
 spot_angle = 22.44201
+
+[node name="Switch" type="AudioStreamPlayer" parent="Landing Lights" index="3" unique_id=1307979421]
+stream = ExtResource("5_0uyxw")
