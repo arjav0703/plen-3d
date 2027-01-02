@@ -69,8 +69,8 @@ volume_db = 3.649
 pitch_scale = 0.85
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1816102245]
-transform = Transform3D(-0.99938536, 0, -0.035055693, 0, 1, 0, 0.035055693, 0, -0.99938536, 0, 0.9981756, -3.5273328)
-fov = 112.5694
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 1, -5.397)
+fov = 85.0
 far = 3000.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=611269654]

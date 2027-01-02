@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://cxl4ptnec8qjl" path="res://plane_assetpack/ComPlaneV2.glb" id="1_br2r2"]
 [ext_resource type="Script" uid="uid://ca7mp5hfael4k" path="res://scripts/strobelight.gd" id="2_8payu"]
 [ext_resource type="Script" uid="uid://c8bw225l1b6lp" path="res://scripts/retract_gear.gd" id="2_i4baq"]
+[ext_resource type="Script" uid="uid://mv1x5nwv7vw0" path="res://scenes/landing_lights.gd" id="4_twpax"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5r1c7"]
 emission_enabled = true
@@ -63,3 +64,37 @@ script = ExtResource("2_8payu")
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Strobelight" index="0" unique_id=532893081]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0147714615, -0.063408434, 0)
 mesh = SubResource("SphereMesh_br2r2")
+
+[node name="Landing Lights" type="Node3D" parent="." index="4" unique_id=484016985]
+script = ExtResource("4_twpax")
+
+[node name="Landing light" type="SpotLight3D" parent="Landing Lights" index="0" unique_id=60208064]
+transform = Transform3D(0.6666667, 0, 0, 0, -0.6630399, 0.069444135, 0, -0.069444135, -0.6630399, 0, 0.15958193, 1.351664)
+light_color = Color(0.96135813, 0.9775763, 0.90553457, 1)
+light_energy = 30.0
+light_indirect_energy = 1.505
+light_volumetric_fog_energy = 6.694
+light_size = 1.0
+distance_fade_enabled = true
+spot_range = 2389.359
+spot_angle = 24.265425
+
+[node name="Landing light2" type="SpotLight3D" parent="Landing Lights" index="1" unique_id=1259650084]
+transform = Transform3D(0.6666666, 0, 0, 0, -0.6377383, 0.19425306, 0, -0.19425306, -0.6377383, 0.63217753, 0.18092346, -0.20233226)
+light_energy = 20.0
+light_indirect_energy = 1.505
+light_volumetric_fog_energy = 6.694
+light_size = 1.0
+distance_fade_enabled = true
+spot_range = 2389.359
+spot_angle = 21.738188
+
+[node name="Landing light3" type="SpotLight3D" parent="Landing Lights" index="2" unique_id=471469671]
+transform = Transform3D(0.6666666, 0, 0, 0, -0.6420753, 0.17939803, 0, -0.17939803, -0.6420753, -0.7255947, 0.18092346, -0.20233226)
+light_energy = 20.0
+light_indirect_energy = 1.505
+light_volumetric_fog_energy = 6.694
+light_size = 1.0
+distance_fade_enabled = true
+spot_range = 2389.359
+spot_angle = 22.44201
