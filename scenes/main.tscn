@@ -47,19 +47,19 @@ shader_parameter/moon_texture_flip_v = false
 shader_parameter/moon_size = 0.07
 shader_parameter/moon_enabled = true
 shader_parameter/atm_moon_mie_tint = Color(0.137255, 0.184314, 0.292196, 1)
-shader_parameter/atm_moon_mie_intensity = 0.5950412726402282
+shader_parameter/atm_moon_mie_intensity = 0.0
 shader_parameter/atm_moon_partial_mie_phase = Vector3(0.36, 1.64, 1.6)
 shader_parameter/starmap_color = Color(0.709804, 0.709804, 0.709804, 0.854902)
 shader_parameter/starmap_texture = ExtResource("9_dp3eg")
 shader_parameter/starmap_flip_u = false
 shader_parameter/starmap_flip_v = false
-shader_parameter/starmap_matrix = Basis(-0.6752651, 0.43325603, 0.59691405, -0.011330456, -0.81529033, 0.5789416, 0.73748815, 0.3841757, 0.555446)
+shader_parameter/starmap_matrix = Basis(0.32070747, 0.67364514, 0.66584456, -0.5917395, -0.40641043, 0.69618607, 0.7395885, -0.6172786, 0.26828358)
 shader_parameter/starmap_enabled = true
 shader_parameter/star_field_color = Color(1, 1, 1, 1)
 shader_parameter/star_field_texture = ExtResource("8_muem4")
 shader_parameter/star_scintillation = 0.75
 shader_parameter/star_scintillation_speed = 0.01
-shader_parameter/star_scintillation_offset = 0.6199999999997345
+shader_parameter/star_scintillation_offset = 0.0
 shader_parameter/noise_tex = ExtResource("7_jbj1t")
 shader_parameter/starfield_enabled = true
 shader_parameter/clouds_night_color = Color(0.090196, 0.094118, 0.129412, 1)
@@ -72,8 +72,8 @@ shader_parameter/cirrus_texture = ExtResource("4_trceg")
 shader_parameter/cirrus_intensity = 2.25
 shader_parameter/cirrus_absorption = 2.0
 shader_parameter/cirrus_sky_tint_fade = 0.0
-shader_parameter/cirrus_position1 = Vector2(0.5072732, 0.5072732)
-shader_parameter/cirrus_position2 = Vector2(0.5072732, 0.5072732)
+shader_parameter/cirrus_position1 = Vector2(0.293317, 0.293317)
+shader_parameter/cirrus_position2 = Vector2(0.293317, 0.293317)
 shader_parameter/cumulus_enabled = true
 shader_parameter/cumulus_hq_noise = false
 shader_parameter/cumulus_steps_zenith = 10
@@ -91,7 +91,7 @@ shader_parameter/cumulus_partial_mie_phase = Vector3(0.957564, 1.042436, 0.412)
 shader_parameter/cumulus_sky_tint_fade = 0.0
 shader_parameter/cumulus_quarter_res = true
 shader_parameter/detailed_reflections = true
-shader_parameter/cumulus_position = Vector2(7.5355024, 7.5355024)
+shader_parameter/cumulus_position = Vector2(1.466529, 1.466529)
 shader_parameter/show_azimuthal_grid = false
 shader_parameter/azimuthal_grid_color = Color(0.87058824, 0.72156864, 0.5294118, 1)
 shader_parameter/azimuthal_grid_rotation_offset = 0.03
@@ -99,8 +99,8 @@ shader_parameter/show_equatorial_grid = false
 shader_parameter/equatorial_grid_color = Color(0, 0.75, 1, 1)
 shader_parameter/equatorial_grid_rotation_offset = 0.03
 shader_parameter/grid_north_celestial_pole = Vector3(0, 0.2756374, 0.9612617)
-shader_parameter/grid_rotation_angle = -2.4743235911731016
-shader_parameter/moon_matrix = Basis(-0.92393726, -0.3824077, 0.0102145225, 0.17848116, -0.45453903, -0.872662, 0.33835554, -0.8044619, 0.48821813)
+shader_parameter/grid_rotation_angle = -1.2457479119196861
+shader_parameter/moon_matrix = Basis(-0.68553996, 0.6663241, 0.2933377, -0.55281067, -0.21423462, -0.80529743, -0.473746, -0.71422386, 0.5152175)
 
 [sub_resource type="Sky" id="Sky_pm3ni"]
 sky_material = SubResource("ShaderMaterial_jscy8")
@@ -110,7 +110,7 @@ radiance_size = 2
 background_mode = 2
 sky = SubResource("Sky_pm3ni")
 ambient_light_source = 3
-ambient_light_color = Color(0.99136853, 0.99136853, 0.99136853, 1)
+ambient_light_color = Color(1, 1, 1, 1)
 reflected_light_source = 2
 tonemap_mode = 3
 tonemap_white = 6.0
@@ -141,28 +141,26 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2394364, 26.186596)
 environment = SubResource("Environment_y6deb")
 camera_attributes = SubResource("CameraAttributesPractical_og1vs")
 script = ExtResource("10_0ld40")
-fog_enabled = false
 editor_time_enabled = false
-current_time = 14.38
+current_time = 9.7
 wind_direction = 2.35619451204804
 metadata/_custom_type_script = "uid://deo0gxkmk2ahd"
 
 [node name="SunLight" type="DirectionalLight3D" parent="Sky3D" unique_id=2017640653]
-transform = Transform3D(0.7140448, 0.41401714, -0.56456167, 0, 0.8064015, 0.59136856, 0.7001, -0.42226365, 0.57580674, -0.56456167, 0.59136856, 0.57580674)
+transform = Transform3D(0.7676179, -0.41004038, 0.49257454, 0, 0.76855755, 0.63978064, -0.64090776, -0.49110705, 0.58995855, 0.49257454, 0.63978064, 0.58995855)
 shadow_enabled = true
 
 [node name="MoonLight" type="DirectionalLight3D" parent="Sky3D" unique_id=847876685]
-transform = Transform3D(0, -0.46163955, -0.8870676, 0.36840916, 0.8246746, -0.42916957, 0.9296638, -0.32680383, 0.17007224, -0.8870676, -0.42916957, 0.17007224)
+transform = Transform3D(0, -0.7382381, -0.6745402, 0.60280454, -0.5382081, 0.589032, -0.7978889, -0.4066159, 0.4450133, -0.6745402, 0.589032, 0.4450133)
 light_color = Color(0.572549, 0.776471, 0.956863, 1)
 light_energy = 0.0
 
 [node name="SkyDome" type="Node" parent="Sky3D" unique_id=387075126]
 script = ExtResource("11_gqmmt")
-sun_azimuth = -3.9171302
-sun_altitude = -0.93804145
-moon_azimuth = -4.5229635
-moon_altitude = -2.0143695
-fog_enabled = false
+sun_azimuth = -2.4459124
+sun_altitude = -0.8765835
+moon_azimuth = -4.129205
+moon_altitude = -0.9409359
 wind_direction = 2.35619451204804
 cumulus_texture_2d = ExtResource("5_a8y0u")
 
@@ -170,7 +168,7 @@ cumulus_texture_2d = ExtResource("5_a8y0u")
 script = ExtResource("12_yc10j")
 editor_time_enabled = false
 dome_path = NodePath("../SkyDome")
-current_time = 14.38
+current_time = 9.7
 year = 2027
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=544362979 node_paths=PackedStringArray("plane")]
@@ -197,6 +195,7 @@ render_target_update_mode = 4
 [node name="Camera3D" type="Camera3D" parent="HUD/SubViewportContainer/SubViewport" unique_id=2050393863]
 transform = Transform3D(-1, 8.742278e-08, 3.821371e-15, 0, -4.371139e-08, 1, 8.742278e-08, 1, 4.371139e-08, 0, 700, 0)
 near = 0.031
+far = 7000.0
 
 [node name="Arrow" type="Polygon2D" parent="HUD/SubViewportContainer" unique_id=958916101]
 polygon = PackedVector2Array(123, 123, 125, 120, 127, 123, 126, 123, 125, 121, 124, 123)
@@ -213,3 +212,9 @@ free_editor_textures = false
 top_level = true
 script = ExtResource("15_jbj1t")
 metadata/_edit_lock_ = true
+
+[node name="Airport2" parent="." unique_id=1256059571 instance=ExtResource("13_trceg")]
+transform = Transform3D(0.31142518, 0, -0.95027065, 0, 1, 0, 0.95027065, 0, 0.31142518, 267.49573, 1, -2131.3745)
+
+[node name="Airport3" parent="." unique_id=168726464 instance=ExtResource("13_trceg")]
+transform = Transform3D(-0.9683438, 0, 0.2496202, 0, 1, 0, -0.2496202, 0, -0.9683438, -3230.3013, 1, 959.59656)
