@@ -1,4 +1,4 @@
-[gd_resource type="Terrain3DAssets" format=3 uid="uid://dn0dx0gka83g5"]
+[gd_resource type="Terrain3DAssets" format=3 uid="uid://beuee436qjm6h"]
 
 [ext_resource type="PackedScene" uid="uid://dmmk8awokqhow" path="res://kenny's assets/kenney_city-kit-suburban_20/Models/GLB format/building-type-a.glb" id="1_ggr10"]
 [ext_resource type="PackedScene" uid="uid://bjy0i7cyqrwc0" path="res://kenny's assets/kenney_city-kit-suburban_20/Models/GLB format/building-type-b.glb" id="2_6ygcg"]
