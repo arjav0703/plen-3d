@@ -17,6 +17,7 @@ height = 0.008
 is_hemisphere = true
 
 [node name="ComPlaneV22" unique_id=779997909 instance=ExtResource("1_br2r2")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
 script = ExtResource("2_i4baq")
 
 [node name="Node3D" type="Node3D" parent="ComPlaneV2" parent_id_path=PackedInt32Array(1700322793) index="6" unique_id=957688399]
